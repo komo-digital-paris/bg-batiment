@@ -29,7 +29,7 @@
   var FR2TR = {
     // nav / buttons
     "Accueil": "Ana Sayfa", "Services": "Hizmetler", "Projets": "Projeler",
-    "À propos": "Hakkımızda", "Contact": "İletişim", "Demander un devis": "Teklif alın",
+    "À propos": "Hakkımızda", "Contact": "İletişim", "Devis en 30 secondes": "30 saniyede teklif",
     // footer
     "Accueil 2": "Ana Sayfa 2", "Tarifs": "Fiyatlar", "Avis": "Yorumlar", "FAQ": "SSS",
     "Confidentialité": "Gizlilik", "Informations": "Bilgiler", "Pages": "Sayfalar",
