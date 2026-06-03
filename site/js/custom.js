@@ -147,7 +147,30 @@
     "Une intervention le jour même est-elle possible ?": "Aynı gün müdahale mümkün mü?",
     "Selon nos disponibilités et la nature de votre demande, une intervention le jour même est possible. Appelez-nous au":
       "Uygunluğumuza ve talebinizin niteliğine göre aynı gün müdahale mümkündür. Bizi şu numaradan arayın:",
-    " : nous ferons notre maximum pour répondre à votre urgence.": " — acil durumunuza yanıt vermek için elimizden geleni yapacağız."
+    " : nous ferons notre maximum pour répondre à votre urgence.": " — acil durumunuza yanıt vermek için elimizden geleni yapacağız.",
+    // --- Pages de détail (labels) ---
+    "Ce que nous proposons": "Sunduklarımız",
+    "Engagement sécurité": "Güvenlik taahhüdü",
+    "Notre méthode": "Yöntemimiz",
+    "Retour à l'accueil": "Ana sayfaya dön",
+    "Notre blog": "Blogumuz",
+    "01. Le besoin": "01. İhtiyaç", "02. La solution": "02. Çözüm", "03. Le résultat": "03. Sonuç",
+    "Comment choisir le bon artisan pour vos travaux": "İşleriniz için doğru ustayı nasıl seçersiniz",
+    "Problèmes électriques courants et comment les résoudre": "Sık görülen elektrik sorunları ve çözümleri",
+    "L'importance des contrôles électriques réguliers": "Düzenli elektrik kontrollerinin önemi",
+    "Comment diagnostiquer les pannes électriques courantes": "Sık görülen elektrik arızaları nasıl teşhis edilir",
+    "Contenu à venir — texte à compléter par BG Bâtiment.": "İçerik yakında — BG Bâtiment tarafından tamamlanacak.",
+    // --- Pages services (libellés) ---
+    "Dépannage électrique": "Elektrik onarımı",
+    "Câblage & rénovation": "Kablolama & yenileme",
+    "Éclairage": "Aydınlatma",
+    "Artisans qualifiés & assurés": "Belgeli & sigortalı ustalar",
+    "Service fiable & ponctuel": "Güvenilir & dakik hizmet",
+    "Tarifs transparents": "Şeffaf fiyatlar",
+    "Solutions économes en énergie": "Enerji tasarruflu çözümler",
+    "Solutions personnalisées": "Kişiye özel çözümler",
+    "Planification & intervention": "Planlama & müdahale",
+    "Contrôle final & garantie": "Son kontrol & garanti"
   };
   var TR2FR = {};
   Object.keys(FR2TR).forEach(function (k) { TR2FR[FR2TR[k]] = k; });
