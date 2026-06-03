@@ -172,6 +172,9 @@
 
 /* ---- Hero: remove the big white gap below the top bar / navbar ---- */
 .hero-section { padding-top: 130px; }
+/* Fill the white band between the orange top-bar and the (blue) hero on the home page:
+   give the transparent navbar the same background as the hero so it's continuous. */
+.home .navbar { background-color: #f6f7ff; }
 @media (max-width: 991px) { .hero-section { padding-top: 104px; } }
 @media (max-width: 767px) { .hero-section { padding-top: 84px; } }
 
