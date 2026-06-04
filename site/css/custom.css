@@ -177,6 +177,25 @@
 .home .navbar { background-color: #f6f7ff; }
 /* Quote button: keep "Devis en 30 secondes" on a single line */
 .nav-button { white-space: nowrap; font-size: 15px; padding-left: 18px; padding-right: 18px; }
+
+/* SAFETY NET — the template's Webflow load/scroll animations don't fire on mobile,
+   which left the hero and other opacity:0 sections invisible. Force them visible ≤991px
+   (desktop keeps its animations). */
+@media (max-width: 991px) {
+  [style*="opacity:0"] { opacity: 1 !important; transform: none !important; }
+}
+/* Hero title: scale down on small screens so it never overflows
+   (!important to beat the template's 50px/479px rule). */
+@media (max-width: 767px) { .hero-title { font-size: 40px !important; line-height: 1.12 !important; } }
+@media (max-width: 479px) { .hero-title { font-size: 29px !important; } }
+
+/* Fix horizontal overflow on mobile: let grid columns shrink (default min-width:auto
+   makes the hero image/long words force the column wider than the screen) + safety guard. */
+@media (max-width: 991px) {
+  html, body { overflow-x: hidden; }
+  .grid-hero > *, .grid-hero, .hero-content-wrap, .hero-title-wrap { min-width: 0; }
+  .hero-title { overflow-wrap: break-word; }
+}
 @media (max-width: 991px) { .hero-section { padding-top: 104px; } }
 @media (max-width: 767px) { .hero-section { padding-top: 84px; } }
 
